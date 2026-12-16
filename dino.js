@@ -314,3 +314,24 @@
   place();
   start();
 })();
+
+/* Animated tab icon: steps the browser-tab favicon through the dino GIF's
+   8 frames. Chrome, Edge and Firefox show it; Safari keeps the still icon.
+   Off for "reduce motion". Browsers slow timers in background tabs, so the
+   icon animates smoothly while you're on the page and more slowly elsewhere. */
+(() => {
+  const script = document.currentScript;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const base = new URL('.', script ? script.src : location.href);
+  const frames = Array.from({ length: 8 }, (_, i) => new URL(`assets/favicon/dino-${i}.png`, base).href);
+  frames.forEach((src) => { new Image().src = src; }); // warm the cache so frames don't flicker
+  const link = document.createElement('link');
+  link.rel = 'icon';
+  link.type = 'image/png';
+  document.querySelectorAll('link[rel="icon"]').forEach((l) => l.remove());
+  document.head.appendChild(link);
+  let i = 0;
+  const step = () => { link.href = frames[i]; i = (i + 1) % frames.length; };
+  step();
+  setInterval(step, 140);
+})();
