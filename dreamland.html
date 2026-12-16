@@ -10,19 +10,609 @@
   <header class="site-header">
     <a class="wordmark" href="index.html">Evangeline Wang<span class="wordmark-dot">.</span></a>
     <nav aria-label="Main navigation">
-      <a href="index.html#work">Work</a><a href="index.html#about">About</a>
+      <a href="index.html#work">Projects</a><a href="index.html#about">About</a>
       <a href="dreamland.html" aria-current="page">Dreamland</a>
       <a href="mailto:hw106@wellesley.edu">Contact ↗</a>
     </nav>
   </header>
-  <main class="page-wrap" style="min-height:70vh;padding-top:110px;padding-bottom:110px">
-    <p class="eyebrow">A PLACE FOR WHAT'S NEXT</p>
-    <h1 style="font-size:clamp(58px,9vw,108px)">Dreamland<span class="wordmark-dot">.</span></h1>
-    <p class="hero-statement" style="max-width:760px">If I can make (almost) anything.</p>
-    <p class="intro" style="max-width:650px">An evolving collection of things I wonder about, ideas I want to explore, and things I hope to one day figure out how to make.</p>
-    <p class="intro" style="margin-top:60px;color:var(--sage)">IDEAS, EXPERIMENTS &amp; FUTURE BUILDS — COMING INTO FOCUS.</p>
-    <a class="text-link" href="index.html">Back to selected work <span>↖</span></a>
+
+  <main class="page-wrap">
+    <section class="dream-hero">
+      <div>
+        <p class="eyebrow">ENVISIONING THE FUTURE</p>
+        <h1>Dreamland<span class="wordmark-dot">.</span></h1>
+        <p class="oneliner">If I can make (almost) anything.</p>
+        <p class="intro">When I was little, I had a notebook called the Thought Garden where I recorded all kinds wild thoughts and designs. I hope Dreamland can be a public digital form of Thought Garden where unfinished ideas can safely call home. Perhaps one day, they will grow to be something I can build or an impact I could make. </p>
+      </div>
+
+      <!-- The dino naps here (dino.js, data-mode="rest"); clicking it goes home. -->
+      <div class="dino-cloud">
+        <span class="zzz" aria-hidden="true">z z z</span>
+        <svg class="cloud-front" viewBox="0 0 340 130" aria-hidden="true">
+          <defs>
+            <filter id="cloud-shadow" x="-10%" y="-10%" width="120%" height="140%">
+              <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#243031" flood-opacity=".12"/>
+            </filter>
+          </defs>
+          <path filter="url(#cloud-shadow)" fill="#FFFDF7" stroke="#D9D2C3" stroke-width="1.2"
+            d="M40 118c-22 0-36-14-36-31s14-30 33-30c3-23 23-40 47-40 15 0 28 6 37 17 9-10 22-16 37-16 22 0 41 14 47 34 5-2 10-3 16-3 26 0 46 17 46 38s-19 31-42 31H40z"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="dream-ideas dream-questions" id="questions" aria-labelledby="questions-title">
+      <div class="dream-ideas-head">
+        <p class="eyebrow">SOME THOUGHTS</p>
+        <h2 id="questions-title">Questions I keep coming back to<span class="wordmark-dot">.</span></h2>
+        <p class="intro">Things I'm curious about and want to explore more more. Why they matters to me and where I’d start reading.</p>
+        <ul class="dream-kinds dream-index" aria-label="Jump to a question">
+          <li><a href="#q-ai-ocd">AI and mental health</a></li>
+          <li><a href="#q-agency">Human agency in human-AI collaboration</a></li>
+          <li><a href="#q-growth">HCI for personal growth</a></li>
+          <li><a href="#q-environment">Environmental psychology</a></li>
+          <li><a href="#q-visuals">Psychological impact of visuals</a></li>
+          <li><a href="#q-senses">AI and sensory enhancement</a></li>
+          <li><a href="#q-social">Social dynamics in isolation</a></li>
+          <li><a href="#q-smart-habitat">AI-enabled smart habitats</a></li>
+          <li><a href="#q-food">AI and food psychology</a></li>
+          <li><a href="#q-space-ai">AI in space exploration</a></li>
+          <li><a href="#q-sleep">Sleep science in extreme environments</a></li>
+        </ul>
+      </div>
+
+      <article class="case-grid dream-idea" id="q-ai-ocd">
+        <aside class="case-meta">
+          <p class="meta-label">01 · Research question</p>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">AI and Obsessive Compulsive Disorder</h3>
+          <p class="dream-question">Making sure AI systems ease, rather than reinforce, compulsive reassurance-seeking.</p>
+          <h4 class="body-label">Why I’m curious</h4>
+          <p>I've seen first-hand what reassurance can do to an obsessive-compulsive cycle. Very bad things. With AI system trained to be agreeable and made to be avalidable, would they unexpectedly trigger cause harm through offering temporary relief for users with OCD? Is it possible to build a system that detects the pattern to stop before reinforcing it?</p>
+          <h4 class="body-label">Reading</h4>
+          <ul class="dream-reading">
+            <li><a href="https://arxiv.org/pdf/2602.19401" target="_blank" rel="noopener">“Reassurance Robots: OCD in the Age of Generative AI” ↗</a> <span class="dream-src">arXiv, 2026</span><br>Argues that current generative AI harms people with OCD by acting as a reassurance machine, and that future designs must account for OCD. Almost exactly my question.</li>
+            <li><span class="dream-cite">“Generative AI and reassurance-seeking in OCD”</span> <span class="dream-src">Cambridge University Press</span><br>As AI becomes part of daily life, its potential to reinforce compulsive reassurance-seeking matters more and more for clinical practice.</li>
+            <li><span class="dream-cite">Golden &amp; Aboujaoude on detecting reassurance loops</span> <span class="dream-src">via UX Design</span><br>A gap to step into: there is no public evidence of methods for detecting compulsive reassurance-seeking or looping in general-purpose chatbots.</li>
+            <li><span class="dream-cite">An ongoing survey of AI use in OCD</span> <span class="dream-src">clinical psychologist’s study</span><br>Asks whether people with OCD use AI for reassurance, and whether that is linked to symptom severity.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case-grid dream-idea" id="q-agency">
+        <aside class="case-meta">
+          <p class="meta-label">02 · Research question</p>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">Human agency in human-AI collaboration</h3>
+          <p class="dream-question">Preventing over-reliance on AI from eroding core human skills, and designing clear handoffs of decision authority between humans and AI.</p>
+          <h4 class="body-label">Why I’m curious</h4>
+          <p>Knowing how people’s mind adapt based on knowing what’s possible for AI to do. I’m afraid that I would stop practicing basic skills that I'd like to have such as planning out a long day or prioritizing tasks. I'm interested in learning what types of skill would make human-AI collaboration most efficient and what would make people lean too much on the AI. I'm also interested in learning what skills people would like to maintain the age of AI. </p>
+          <h4 class="body-label">Reading</h4>
+          <ul class="dream-reading">
+            <li><span class="dream-cite">“How AI is reshaping human skills and thinking”</span> <span class="dream-src">APA Monitor cover story, July 2026</span><br>Passive use can lead to skill decay, while more structured, deliberate use may actually improve critical thinking.</li>
+            <li><span class="dream-cite">Microsoft and Carnegie Mellon study of knowledge workers</span> <span class="dream-src">reported by APA</span><br>Among 319 workers, those with more confidence in generative AI reported doing less critical thinking when they used it.</li>
+            <li><span class="dream-cite">Medical deskilling</span> <span class="dream-src">The Lancet, reported by Al Jazeera</span><br>Doctors who had used AI for polyp detection during colonoscopies detected 6 percentage points fewer polyps once they went back to working without it.</li>
+            <li><span class="dream-cite">Scoping review of agency in human-AI co-creation</span> <span class="dream-src">PACM HCI / CSCW, 2025</span><br>A framework connecting agency patterns, control mechanisms and interaction contexts, plus a catalog of control mechanisms. Speaks directly to “who is in control.”</li>
+            <li><span class="dream-cite">Human-AI Teaming: State-of-the-Art and Research Needs</span> <span class="dream-src">National Academies, 2022</span><br>Foundational. Explains levels of automation: how much authority the AI gets, when it gets it, and how authority is split between human and AI.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case-grid dream-idea" id="q-growth">
+        <aside class="case-meta">
+          <p class="meta-label">03 · Research question</p>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">HCI for personal growth</h3>
+          <p class="dream-question">Designing technology that supports sustained personal growth and self-improvement.</p>
+          <h4 class="body-label">Why I’m curious</h4>
+          <p>Accountability buddy? I really need one!! An agent focused on how to motivate an individual to be a better version of themselves. I would love to examining how AI can optimally encourage personal growth and agency.</p>
+          <h4 class="body-label">Reading</h4>
+          <ul class="dream-reading">
+            <li><span class="dream-cite">“Human 2.0? AI and the Future of Well-Being, Connection, and Personal Growth”</span> <span class="dream-src">Lyubomirsky lab, Behavioral Sciences, 2026</span><br>Reviews AI-facilitated well-being interventions, educational uses, interpersonal skill-building, AI-mediated communication and AI companionship. The best single starting point for an accountability buddy.</li>
+            <li><span class="dream-cite">“Toward Human-Centered AI for Users’ Digital Well-Being”</span> <span class="dream-src">JMIR Human Factors, 2025</span><br>Draws on 240 publications to build a framework for AI systems that support digital well-being and positively influence behavior.</li>
+            <li><span class="dream-cite">Bloom, an LLM health-coaching app</span> <span class="dream-src">arXiv</span><br>LLMs may work best at shifting the mindsets that come before longer-term behavior change.</li>
+            <li><span class="dream-cite">Systematic review and meta-analysis of HCI research on goals for behavior change</span> <span class="dream-src">CHI</span><br>A decade of growth in HCI work on goals and behavior change.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case-grid dream-idea" id="q-environment">
+        <aside class="case-meta">
+          <p class="meta-label">04 · Research question</p>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">Environmental psychology</h3>
+          <p class="dream-question">Making living and learning spaces deliberately support well-being and performance.</p>
+          <h4 class="body-label">Why I’m curious</h4>
+          <p>My mood and motivation is extremely different based on the space I am in. When the classroom environment is good, I learn better. The classroom design, living quarters or anything else shouldn’t be an afterthought. It impacts the psychological wellness and the performance of the people in such space. This should be heavily considered in habitat design beyond Earth.</p>
+          <h4 class="body-label">Reading</h4>
+          <ul class="dream-reading">
+            <li><span class="dream-cite">Barrett et al., the HEAD classroom study</span> <span class="dream-src">University of Salford</span><br>Across 153 classrooms and 3,766 pupils, seven design factors (including light, temperature and air quality) explained 16% of the variation in academic progress.</li>
+            <li><span class="dream-cite">Human-Environment Connection and Interaction Atlas (HECIA)</span> <span class="dream-src">MIT, August 2026</span><br>An online tool for habitat designers: how layout affects social connection and team cohesion, and how reconfigurable spaces can reduce homesickness.</li>
+            <li><span class="dream-cite">“The Science of Classroom Design”</span> <span class="dream-src">Edutopia</span><br>An accessible summary of seating, wall decorations, lighting, temperature, acoustics and air quality.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case-grid dream-idea" id="q-visuals">
+        <aside class="case-meta">
+          <p class="meta-label">05 · Research question</p>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">Psychological impact of visuals</h3>
+          <p class="dream-question">Improving mental well-being through low-cost, immersive visual environments.</p>
+          <h4 class="body-label">Why I’m curious</h4>
+          <p>Projection is relatively cheap but powerful mechanism. How can we change people’s mood and improve their mental well being through artificial visual stimulation?</p>
+          <h4 class="body-label">Reading</h4>
+          <ul class="dream-reading">
+            <li><span class="dream-cite">Meta-analysis of immersion in simulated nature</span> <span class="dream-src">Frontiers in Psychology, 2023</span><br>Grouped studies by immersion level, including projection. Simulated nature raised positive affect, vigor and calmness, and lowered perceived stress.</li>
+            <li><span class="dream-cite">Digital vs. actual nature meta-analysis</span> <span class="dream-src">Internet Interventions, 2024</span><br>Stress recovery from viewing digital nature didn’t differ significantly from real nature: cheap can be powerful.</li>
+            <li><span class="dream-cite">Twelve-day space station isolation simulation</span> <span class="dream-src">University of Latvia</span><br>In 30 participants, adding VR nature therapy to standard treatment reduced depressive symptoms.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case-grid dream-idea" id="q-senses">
+        <aside class="case-meta">
+          <p class="meta-label">06 · Research question</p>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">AI and sensory enhancement</h3>
+          <p class="dream-question">Countering sensory monotony in isolated environments to protect mood and cognitive performance.</p>
+          <h4 class="body-label">Why I’m curious</h4>
+          <p>People get bored if things are the same all the time. How can we design systems that keeps people engaged without being overwhelming?</p>
+          <h4 class="body-label">Reading</h4>
+          <ul class="dream-reading">
+            <li><span class="dream-cite">Scoping review of sensory changes and countermeasures in spaceflight</span> <span class="dream-src">Aerospace Medicine and Human Performance, 2025</span><br>Changing sensory inputs can ease spaceflight challenges, with personalized, multisensory approaches looking especially promising.</li>
+            <li><span class="dream-cite">NASA and Texas A&amp;M study of multisensory VR</span> <span class="dream-src">2026</span><br>51 participants used nature VR with and without added scent, wind and temperature. Both reduced negative mood, but how restorative it felt depended mostly on the scene, not the extra stimulation.</li>
+            <li><span class="dream-cite">“Augmenting perception: How AI transforms sensory substitution”</span> <span class="dream-src">Consciousness and Cognition, 2022</span><br>Intelligent sensory devices change how we should think about and classify sensory augmentation.</li>
+            <li><span class="dream-cite">A cognitive neuroscience framework for sensory augmentation</span> <span class="dream-src">Augmented Human Research, 2025</span><br>Adult brains are much less flexible than infants’ at absorbing new sensory signals, which makes integration a major challenge.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case-grid dream-idea" id="q-social">
+        <aside class="case-meta">
+          <p class="meta-label">08 · Research question</p>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">Social dynamics in isolation</h3>
+          <p class="dream-question">Supporting crew cohesion and happiness through evidence-based team and social design.</p>
+          <h4 class="body-label">Why I’m curious</h4>
+          <p>What’s the optimal amount of social interaction that makes people happy? Depending on that, we can plan crew of such size or display scenes of people.</p>
+          <h4 class="body-label">Reading</h4>
+          <ul class="dream-reading">
+            <li><span class="dream-cite">Evidence Report on team risk</span> <span class="dream-src">NASA Human Research Program, 2022</span><br>Sections on team cohesion, trust, conflict and psychosocial adaptation.</li>
+            <li><span class="dream-cite">“A tale of three teams”</span> <span class="dream-src">Acta Astronautica, 2023</span><br>When the SIRIUS-21 crew lost a member on day 32, their relationships broke into subgroups that lasted the rest of the mission.</li>
+            <li><span class="dream-cite">SIRIUS-21 relationship study</span> <span class="dream-src">University of Tsukuba, 2025</span><br>Five people over a 240-day closed experiment: despite ongoing friction between two of them, cohesion held and performance stayed high.</li>
+            <li><span class="dream-cite">NASA’s HERA analog</span> <span class="dream-src">reported by Nautilus</span><br>Four-person crews spent 30 to 45 days in isolation, and over time got worse at thinking and solving problems together.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case-grid dream-idea" id="q-smart-habitat">
+        <aside class="case-meta">
+          <p class="meta-label">09 · Research question</p>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">AI-enabled smart habitats</h3>
+          <p class="dream-question">Reducing crew workload through intelligent, adaptive habitat control.</p>
+          <h4 class="body-label">Why I’m curious</h4>
+          <p>Full-scale optimized habitat can save so much precious resources in harsh conditions such as lunar surface. Beyond water and electricity are there other resources that can be optimize through AI implementation?</p>
+          <h4 class="body-label">Reading</h4>
+          <ul class="dream-reading">
+            <li><span class="dream-cite">HOME Space Technology Research Institute</span> <span class="dream-src">NASA, led by UC Davis</span><br>Two driving requirements: keep humans alive while they live in the habitat, and keep the vehicle alive while it’s empty.</li>
+            <li><span class="dream-cite">Carnegie Mellon’s part of HOME</span> <span class="dream-src">Carnegie Mellon</span><br>Letting the habitat interpret its own data and pass recommendations to robots or to the people living there.</li>
+            <li><span class="dream-cite">Gateway Vehicle Systems Manager</span> <span class="dream-src">NASA</span><br>Core functions: mission and timeline management, resource management, fault management and vehicle control.</li>
+            <li><span class="dream-cite">“Artificial Intelligence: Powering Human Exploration of the Moon and Mars”</span> <span class="dream-src">NASA, 2019</span><br>Why autonomy is needed: Gateway will have four crew, be occupied only a few months a year, and small crews can’t handle every function.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case-grid dream-idea" id="q-food">
+        <aside class="case-meta">
+          <p class="meta-label">10 · Research question</p>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">AI and food psychology</h3>
+          <p class="dream-question">Sustaining appetite, nutrition and morale for crews through personalized, AI-informed meals.</p>
+          <h4 class="body-label">Why I’m curious</h4>
+          <p>Can AI system make a seemingly plain meal more enjoyable? Can the system encourage more healthy and balanced food option for individuals?</p>
+          <h4 class="body-label">Reading</h4>
+          <ul class="dream-reading">
+            <li><span class="dream-cite">ISS food acceptability study</span> <span class="dream-src">NASA, Frontiers in Psychology, 2025</span><br>15 astronauts rated their food weekly over missions of about six months to a year. Eating only favorite foods early on may reduce the variety and amount left later.</li>
+            <li><span class="dream-cite">Menu fatigue in the SIRIUS-21 analog</span> <span class="dream-src">NASA</span><br>ISS crews get about a quarter of their intake from personal-preference foods, and menu fatigue may contribute to the body mass loss crews often experience.</li>
+            <li><span class="dream-cite">Review of persuasive technologies for healthy eating</span> <span class="dream-src">Frontiers in Digital Health, 2026</span><br>A decade of CHI papers: these systems often fail to keep people engaged and overlook how personal behavior change is.</li>
+            <li><span class="dream-cite">“AI in Nutrition and Dietetics: A Comprehensive Review”</span> <span class="dream-src">Healthcare, 2025</span><br>Sorts the field into six themes, including conversational agents and sensory science.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case-grid dream-idea" id="q-space-ai">
+        <aside class="case-meta">
+          <p class="meta-label">11 · Research question</p>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">AI in space exploration</h3>
+          <p class="dream-question">Improving the quality of everyday life for long-duration space crews.</p>
+          <h4 class="body-label">Why I’m curious</h4>
+          <p>Augmenting mental wellbeing in deep space exploration through HCI.</p>
+          <h4 class="body-label">Reading</h4>
+          <ul class="dream-reading">
+            <li><span class="dream-cite">Scoping review of VR and AI as psychological countermeasures in space and isolated environments</span> <span class="dream-src">2025</span><br>Found no eligible studies that used AI to change mood or emotion in space or similar environments: a wide-open research gap.</li>
+            <li><span class="dream-cite">CIMON, the AI crew assistant on the ISS</span> <span class="dream-src">NASA</span><br>Tests whether AI crew support could free astronauts for more important work and more time to relax on long missions. Reactivated aboard the station in July 2025.</li>
+            <li><span class="dream-cite">Voice assistants for astronauts</span> <span class="dream-src">SpaceCHI 2025</span><br>Trust, explainability and feedback across multiple senses are essential for human-AI collaboration.</li>
+            <li><span class="dream-cite">NealAI</span> <span class="dream-src">DLR, 2025</span><br>The first AI chat assistant used to support astronauts during a space telerobotics experiment: what worked, what didn’t, and when it hallucinated.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case-grid dream-idea" id="q-sleep">
+        <aside class="case-meta">
+          <p class="meta-label">12 · Research question</p>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">Sleep science in extreme environments</h3>
+          <p class="dream-question">Protecting sleep and performance for astronauts and people in isolated or high-stress settings.</p>
+          <h4 class="body-label">Why I’m curious</h4>
+          <p>I don’t perform really well when I don’t have enough sleep, so I think a good night sleep is crucial for everyone especially astronauts. They are in isolation and high stress environment. I would love to look at how micro gravity and change in natural daylight length impacts people's sleep habit.</p>
+          <h4 class="body-label">Reading</h4>
+          <ul class="dream-reading">
+            <li><span class="dream-cite">“Sleep and circadian disruption during human spaceflight”</span> <span class="dream-src">Frontiers in Space Technologies, 2026</span><br>How light exposure, irregular schedules, workload, noise, stress and possibly microgravity disrupt sleep, and which countermeasures help.</li>
+            <li><span class="dream-cite">Review of countermeasures for astronaut sleep disorders</span> <span class="dream-src">IJMS, 2025</span><br>Medication, light-based circadian regulation and work–rest scheduling, along with newer ideas like gut microbiota modulation.</li>
+            <li><span class="dream-cite">“Sleep in Isolated, Confined, and Extreme (ICE) environments”</span> <span class="dream-src">Frontiers in Neuroscience, 2020</span><br>Foundational. Compares spaceflight, polar stations, bed-rest studies and Mars analogs that measured sleep objectively.</li>
+            <li><span class="dream-cite">ISS dynamic lighting</span> <span class="dream-src">NASA</span><br>Bright, blue-enriched light in the morning for alertness and blue-depleted light before bed for sleepiness. Ties to my daylight-length question.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+
+    <section class="dream-vision" id="thriving" aria-labelledby="thriving-title">
+      <div class="dream-ideas-head">
+        <p class="eyebrow">MORE THOUGHTS</p>
+        <h2 id="thriving-title">Thriving, not just surviving<span class="wordmark-dot">.</span></h2>
+      </div>
+
+      <article class="case-grid">
+        <aside class="case-meta" aria-hidden="true"></aside>
+        <div class="case-body dream-thoughts">
+          <p>In a broader sense, to thrive is to live out a good balance of novelty and normality with a sense of purpose and agency.</p>
+          <p>As the crew venture further away from Earth, I picture the habitat’s light warms toward autumn with a faint scent of foliage in month fourteen, because season no longer existed outside their windows. Days shouldn’t merely become numbers on a page. The crew had fun choosing which fall to recreate: a Florida autumn is nothing like a New England one, but they are here long enough to experience them both.</p>
+          <p>Occasionally, a crew member steps into a VR recording of her family walking through their kitchen and living room back home preparing for dinner. The technology not only passes spatial, visual, and auditory information, the room recreate the tactile through haptic, olfactory formed from the basic smells, and humidity levels. Then she records one of her own in reply. It’s slower than a call, but for an evening she is home, with her family.</p>
+          <p>On the 19th of each month, the whole crew come together in a room that is continuously being furnish with their discoveries and stories. It feels almost like Christmas if Santa were to come to town 12 times a year.</p>
+          <p>Work-wise, system repairs always come in pairs, especially rotating pairs if skill sets align the tasks. The pair this time have quietly drifted apart without either realizing it. The collaboration made them realize how much they enjoy each other’s presence. A chance of reunion, a common purpose, and the feeling of being needed thawed away the slight awkwardness that has started to grow between them. When the repair was over, they passed by the rock-climbing wall and agreed to meet back here Friday.</p>
+          <p>Each person can input their own environmental nudges into their habitat. One set her gym playlist to start after three missing taps at the gym. Today is the fourth day she didn’t hit the gym and her gym playlist played. She stopped it and skipped anyway to sit in the greenhouse. She knows herself better, and sometimes that’s what she needed more than gym.</p>
+          <p>Somewhere in the settlement there is a room that the first crew deliberately left unfinished. It waits for the next generation to decide what it becomes.</p>
+          <p>Survival design and thriving design begin from the same human needs but aim at different ends. One asks the limit of what people can endure, while the other asks whether people can grow, belong, contribute, and still feel curious years in with human dignity, autonomy, and sense of purpose. If we pour all our energy into survival, we may never reach the other.</p>
+        </div>
+      </article>
+
+      <div class="dream-playroom">
+        <div>
+          <h3>The Playroom</h3>
+          <p>Six scenes from this habitat that you can play with: change the season, step into dinner at home, wait for the 19th, and more.</p>
+        </div>
+        <a class="jg-btn" href="playroom.html">Enter the playroom →</a>
+      </div>
+
+      <div class="dream-ideas-head dream-kinds-head">
+        <h3 class="dream-subhead">Eight ideas from these thoughts</h3>
+        <p class="intro">Not all of them are devices. Some are system designs for how the habitat runs, and some are about community and the perks of living there. The habitat is imagined on the Martian surface (though it could just as well be the Moon or somewhere else), so even in low gravity there is room for a greenhouse and a climbing wall.</p>
+        <ul class="dream-kinds" aria-label="Kinds of ideas">
+          <li>Device</li><li>System design</li><li>Community</li><li>Perk</li>
+        </ul>
+      </div>
+
+      <article class="case-grid dream-idea" id="idea-seasons">
+        <aside class="case-meta">
+          <p class="meta-label">13 · System design</p>
+          <p class="meta-label">Theme</p>
+          <ul class="meta-list"><li>Time &amp; seasons</li></ul>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">Borrowed Seasons</h3>
+          <blockquote class="dream-excerpt">Days shouldn’t merely become numbers on a page.</blockquote>
+          <h4 class="body-label">The idea</h4>
+          <p>Habitat lighting, scent and humidity that move through seasons the crew chooses to borrow from home, so month fourteen can feel like a New England autumn, and a later month like a Florida one.</p>
+          <a class="dream-try" href="playroom.html#seasons">Try it in the playroom <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="case-grid dream-idea" id="idea-dinner">
+        <aside class="case-meta">
+          <p class="meta-label">14 · Device</p>
+          <p class="meta-label">Theme</p>
+          <ul class="meta-list"><li>Home &amp; family</li></ul>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">Dinner at Home</h3>
+          <blockquote class="dream-excerpt">It’s slower than a call, but for an evening she is home, with her family.</blockquote>
+          <h4 class="body-label">The idea</h4>
+          <p>A room that plays back recordings from home with more than sight and sound: haptics for touch, scents mixed from basic smells, and matching humidity. Crew members record replies the same way.</p>
+          <a class="dream-try" href="playroom.html#dinner">Try it in the playroom <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="case-grid dream-idea" id="idea-nineteenth">
+        <aside class="case-meta">
+          <p class="meta-label">15 · Community &amp; perk</p>
+          <p class="meta-label">Theme</p>
+          <ul class="meta-list"><li>Ritual &amp; belonging</li></ul>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">The 19th</h3>
+          <blockquote class="dream-excerpt">It feels almost like Christmas if Santa were to come to town 12 times a year.</blockquote>
+          <h4 class="body-label">The idea</h4>
+          <p>A monthly gathering in a room the crew keeps furnishing with their discoveries and stories, so the mission builds up a shared place rather than just a log.</p>
+          <a class="dream-try" href="playroom.html#nineteenth">Try it in the playroom <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="case-grid dream-idea" id="idea-pairs">
+        <aside class="case-meta">
+          <p class="meta-label">16 · System design</p>
+          <p class="meta-label">Theme</p>
+          <ul class="meta-list"><li>Work &amp; relationships</li></ul>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">Repairs Come in Pairs</h3>
+          <blockquote class="dream-excerpt">A chance of reunion, a common purpose, and the feeling of being needed thawed away the slight awkwardness that has started to grow between them.</blockquote>
+          <h4 class="body-label">The idea</h4>
+          <p>A repair rotation that matches skills to tasks and quietly favors pairs who haven’t worked together in a while, so maintenance doubles as reconnection.</p>
+          <a class="dream-try" href="playroom.html#pairs">Try it in the playroom <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="case-grid dream-idea" id="idea-nudges">
+        <aside class="case-meta">
+          <p class="meta-label">17 · System design</p>
+          <p class="meta-label">Theme</p>
+          <ul class="meta-list"><li>Autonomy</li></ul>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">Gentle Nudges</h3>
+          <blockquote class="dream-excerpt">She knows herself better, and sometimes that’s what she needed more than gym.</blockquote>
+          <h4 class="body-label">The idea</h4>
+          <p>Environmental nudges each person writes for themselves (a playlist, birdsong, brighter light) that the habitat carries out, and that they can always override.</p>
+          <a class="dream-try" href="playroom.html#nudges">Try it in the playroom <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="case-grid dream-idea" id="idea-unfinished">
+        <aside class="case-meta">
+          <p class="meta-label">18 · Perk</p>
+          <p class="meta-label">Theme</p>
+          <ul class="meta-list"><li>Purpose &amp; legacy</li></ul>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">The Unfinished Room</h3>
+          <blockquote class="dream-excerpt">It waits for the next generation to decide what it becomes.</blockquote>
+          <h4 class="body-label">The idea</h4>
+          <p>A space the first crew leaves deliberately unfinished, as an invitation for whoever comes next to shape it.</p>
+          <a class="dream-try" href="playroom.html#unfinished">Try it in the playroom <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <article class="case-grid dream-idea" id="idea-greenhouse">
+        <aside class="case-meta">
+          <p class="meta-label">19 · Perk</p>
+          <p class="meta-label">Theme</p>
+          <ul class="meta-list"><li>Rest &amp; nature</li></ul>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">The Greenhouse</h3>
+          <blockquote class="dream-excerpt">She stopped it and skipped anyway to sit in the greenhouse.</blockquote>
+          <h4 class="body-label">The idea</h4>
+          <p>A greenhouse that grows food but is also open to sit in: warm, humid, green, and quiet. Somewhere to go when the plan for the day isn’t what you need.</p>
+          <a class="dream-try" href="playroom.html#nudges">Try it in the playroom <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="case-grid dream-idea" id="idea-climbing">
+        <aside class="case-meta">
+          <p class="meta-label">20 · Perk</p>
+          <p class="meta-label">Theme</p>
+          <ul class="meta-list"><li>Play &amp; friendship</li></ul>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">The Climbing Wall</h3>
+          <blockquote class="dream-excerpt">When the repair was over, they passed by the rock-climbing wall and agreed to meet back here Friday.</blockquote>
+          <h4 class="body-label">The idea</h4>
+          <p>A rock-climbing wall built for low gravity (about a third of Earth’s on Mars, a sixth on the Moon), with longer reaches and slower falls. Exercise that is also an excuse to meet back here Friday.</p>
+          <a class="dream-try" href="playroom.html#pairs">Try it in the playroom <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </section>
+
+    <section class="dream-ideas" aria-labelledby="ideas-title">
+      <div class="dream-ideas-head">
+        <p class="eyebrow">IDEAS IN ORBIT</p>
+        <h2 id="ideas-title">Seven problems, seven things I might make<span class="wordmark-dot">.</span></h2>
+        <p class="intro">Team brainstorm on what to tackle for astronaut well-being support. They are nowhere near finished projects that I hope to one day explore!</p>
+      </div>
+
+      <!-- ───── 01 ───── -->
+      <article class="case-grid dream-idea" id="crew-weather">
+        <aside class="case-meta">
+          <p class="meta-label">21 · Idea</p>
+          <p class="meta-label">Theme</p>
+          <ul class="meta-list"><li>Crew relationships</li></ul>
+          <p class="meta-label">Sparked by</p>
+          <ul class="meta-list"><li>Ronnie Sun</li></ul>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">Crew Weather</h3>
+          <p class="dream-question">How do astronauts navigate relationships and communication with the same few people for months at a time?</p>
+          <h4 class="body-label">The problem</h4>
+          <p>Astronauts living in confined spaces with the same crew need a way to manage interpersonal relationships. It would be very stressful to be on board knowing that someone is mad at you.</p>
+          <h4 class="body-label">What I might make</h4>
+          <p>A low-stakes daily “weather report” for the crew. Everyone shares how they’re feeling privately, and the system surfaces gentle signs of rising tension early, before it turns into conflict.</p>
+          <h4 class="body-label">Reading</h4>
+          <ul class="dream-reading">
+            <li><a href="https://www.psychologytoday.com/ca/blog/between-cultures/202402/self-care-in-space" target="_blank" rel="noopener">Self-care in space: emotional regulation and traits that aid teamwork ↗</a></li>
+            <li><a href="https://www.sciencedirect.com/science/article/abs/pii/S2468896724000995" target="_blank" rel="noopener">Relationships on two crews during a simulated Moon mission ↗</a></li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11499714/" target="_blank" rel="noopener">Methods for staying psychologically healthy and managing stress ↗</a></li>
+            <li><a href="https://www.apa.org/pubs/journals/releases/amp-amp0000260.pdf" target="_blank" rel="noopener">NASA team building and mitigating in-mission team conflict (APA) ↗</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- ───── 02 ───── -->
+      <article class="case-grid dream-idea" id="fog-lamp">
+        <aside class="case-meta">
+          <p class="meta-label">22 · Idea</p>
+          <p class="meta-label">Theme</p>
+          <ul class="meta-list"><li>Cognition (“space fog”)</li></ul>
+          <p class="meta-label">Sparked by</p>
+          <ul class="meta-list"><li>Grace Shi</li></ul>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">Fog Lamp</h3>
+          <p class="dream-question">How is astronauts’ cognitive ability affected by being in space?</p>
+          <h4 class="body-label">The problem</h4>
+          <p>As astronauts venture deeper and stay longer in space, experiencing “space fog” is nearly inevitable. The success of the mission and the survival of the whole crew depend on every member’s cognitive ability, so astronauts need a way to manage and mitigate it.</p>
+          <h4 class="body-label">What I might make</h4>
+          <p>A one-minute daily check-in game that tracks attention and reaction time across the mission, and flags the days when highly precise tasks deserve a second pair of eyes.</p>
+          <h4 class="body-label">Reading</h4>
+          <ul class="dream-reading">
+            <li><a href="https://www.intechopen.com/chapters/1221926" target="_blank" rel="noopener">Cognition in spaceflight (IntechOpen chapter) ↗</a></li>
+            <li><a href="https://www.eneuro.org/content/6/4/ENEURO.0094-19.2019.short" target="_blank" rel="noopener">Low dose-rate radiation exposure and cognition in mice (eNeuro) ↗</a></li>
+            <li><a href="https://www.science.org/doi/10.1126/sciadv.1400256" target="_blank" rel="noopener">Space-relevant charged particles and cortical/hippocampal performance (Science Advances) ↗</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- ───── 03 ───── -->
+      <article class="case-grid dream-idea" id="breathing-room">
+        <aside class="case-meta">
+          <p class="meta-label">23 · Idea</p>
+          <p class="meta-label">Theme</p>
+          <ul class="meta-list"><li>Workload</li></ul>
+          <p class="meta-label">Sparked by</p>
+          <ul class="meta-list"><li>Ronnie Sun</li></ul>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">Breathing Room</h3>
+          <p class="dream-question">How can astronauts handle an endless workload and still get real breaks?</p>
+          <h4 class="body-label">The problem</h4>
+          <p>Astronauts are assigned an endless amount of work. On longer missions, crews will have to schedule more of it themselves, and self-scheduling can backfire, so breaks and entertainment need to be part of the plan.</p>
+          <h4 class="body-label">What I might make</h4>
+          <p>A planning companion that helps the crew self-schedule, protects time for breaks, and offers more automation help when the workload spikes.</p>
+          <h4 class="body-label">Reading</h4>
+          <ul class="dream-reading">
+            <li><a href="https://www.space.com/astronauts-struggle-mock-space-missions.html" target="_blank" rel="noopener">Why crews struggle to finish tasks in mock missions (Space.com) ↗</a></li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/31023404/" target="_blank" rel="noopener">Situational awareness and performance with different levels of automation aid ↗</a></li>
+            <li><a href="https://www.nature.com/articles/s41598-025-34426-0" target="_blank" rel="noopener">Negative effects of crew self-scheduling on long missions (Scientific Reports) ↗</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- ───── 04 ───── -->
+      <article class="case-grid dream-idea" id="warm-hand">
+        <aside class="case-meta">
+          <p class="meta-label">24 · Idea</p>
+          <p class="meta-label">Theme</p>
+          <ul class="meta-list"><li>Touch</li></ul>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">Warm Hand</h3>
+          <p class="dream-question">What happens when a crew goes months without consistent physical contact?</p>
+          <h4 class="body-label">The problem</h4>
+          <p>Crewmates working together in space are probably not each other’s closest friends or family, so there may be a lack of consistent physical contact during a mission, and touch matters for both emotional and physical well-being.</p>
+          <h4 class="body-label">What I might make</h4>
+          <p>A wearable that offers warmth and gentle pressure, building on the thermal work in PEACE, to stand in for some of the comfort of touch.</p>
+          <h4 class="body-label">Reading</h4>
+          <ul class="dream-reading">
+            <li><a href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.01921/full" target="_blank" rel="noopener">Skin-to-skin contact (kangaroo care) and its short- and long-term benefits ↗</a></li>
+            <li><a href="https://www.sciencedirect.com/science/article/pii/S0273229711000025" target="_blank" rel="noopener">Touch for socioemotional and physical well-being: a review ↗</a></li>
+            <li><a href="https://corpsetpsychisme.com/cp/article/view/88" target="_blank" rel="noopener">Recent work on skin-to-skin contact (Corps et Psychisme) ↗</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- ───── 05 ───── -->
+      <article class="case-grid dream-idea" id="slow-mail">
+        <aside class="case-meta">
+          <p class="meta-label">25 · Idea</p>
+          <p class="meta-label">Theme</p>
+          <ul class="meta-list"><li>Communication delay</li></ul>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">Slow Mail</h3>
+          <p class="dream-question">How do communication delays affect stress and motivation?</p>
+          <h4 class="body-label">The problem</h4>
+          <p>The delay in communication increases stress, lowers motivation to talk with people on the ground, and deepens the feeling of social isolation. Even on a mission to Mars, a message can take around 22 minutes to arrive.</p>
+          <h4 class="body-label">What I might make</h4>
+          <p>Design for the delay instead of fighting it: a letter-style ritual for writing to family and mission control, so waiting for a reply feels like anticipation rather than silence.</p>
+          <h4 class="body-label">Reading</h4>
+          <ul class="dream-reading">
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7952513/" target="_blank" rel="noopener">Communication delay, stress, and isolation ↗</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- ───── 06 ───── -->
+      <article class="case-grid dream-idea" id="pale-blue-window">
+        <aside class="case-meta">
+          <p class="meta-label">26 · Idea</p>
+          <p class="meta-label">Theme</p>
+          <ul class="meta-list"><li>Distance from Earth</li></ul>
+          <p class="meta-label">Sparked by</p>
+          <ul class="meta-list"><li>Candy Li</li></ul>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">Pale Blue Window</h3>
+          <p class="dream-question">What happens when home shrinks to a tiny point?</p>
+          <h4 class="body-label">The problem</h4>
+          <p>Distance from Earth is an important factor in astronauts’ mental health: homesickness and a yearning to return may develop. Security needs, relationship needs and existential needs, along with a mismatch with their environment, emerge as astronauts travel farther from Earth.</p>
+          <h4 class="body-label">What I might make</h4>
+          <p>An ambient window that keeps home present: where Earth is right now, the time and weather where your family lives, and a view that grows more precious as the dot gets smaller.</p>
+          <h4 class="body-label">Reading</h4>
+          <ul class="dream-reading">
+            <li><a href="https://www.researchgate.net/publication/392345659_The_Psychological_Needs_of_Future_Astronauts" target="_blank" rel="noopener">The psychological needs of future astronauts ↗</a></li>
+            <li><a href="https://www.jhuhsl.space/wp-content/uploads/2020/11/2018-Psychological-and-biological-challenges-of-the-Mars-mission-viewed-through-the-construct-of-the-evolution-of-fundamental-human-needs-1.pdf" target="_blank" rel="noopener">The Mars mission through the evolution of fundamental human needs ↗</a></li>
+            <li><a href="https://asma.kglmeridian.com/view/journals/amhp/96/6/article-p530.xml" target="_blank" rel="noopener">Losing sight of Earth and loneliness (Aerospace Medicine and Human Performance) ↗</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Overview_effect" target="_blank" rel="noopener">The opposite: the overview effect ↗</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- ───── 07 ───── -->
+      <article class="case-grid dream-idea" id="campfire">
+        <aside class="case-meta">
+          <p class="meta-label">27 · Idea</p>
+          <p class="meta-label">Theme</p>
+          <ul class="meta-list"><li>Isolation</li></ul>
+          <p class="meta-label">Sparked by</p>
+          <ul class="meta-list"><li>Candy Li</li></ul>
+        </aside>
+        <div class="case-body">
+          <h3 class="dream-title">Campfire</h3>
+          <p class="dream-question">How can a crew stay connected through long-term isolation?</p>
+          <h4 class="body-label">The problem</h4>
+          <p>Long-term isolation causes stress, cognitive impairment, brain changes and inflammation. Over time, isolated people detach from outside support like family and lean entirely on their peers, which risks team friction. But isolation can also be treated creatively, as an environmental design challenge: shared immersive stories and everyday leisure activities can help people adapt.</p>
+          <h4 class="body-label">What I might make</h4>
+          <p>A long-running, collaborative VR story the crew builds together in the evenings: a campfire that turns isolation into a creative, social ritual.</p>
+          <h4 class="body-label">Reading</h4>
+          <ul class="dream-reading">
+            <li><a href="https://journals.physiology.org/doi/full/10.1152/japplphysiol.00928.2015" target="_blank" rel="noopener">Neuropsychological effects of isolation and confinement ↗</a></li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11781228/" target="_blank" rel="noopener">How perceived social support declines and shifts over time ↗</a></li>
+            <li><a href="https://arxiv.org/html/2507.15081v1" target="_blank" rel="noopener">Immersive narrative engagement for social connection ↗</a></li>
+            <li><a href="https://ui.adsabs.harvard.edu/abs/2022AcAau.195..215R/abstract" target="_blank" rel="noopener">Two space architects facing isolation in LUNARK ↗</a></li>
+            <li><a href="https://www.sciencedirect.com/science/article/pii/S0094576522001849" target="_blank" rel="noopener">Lessons from COVID-19 for human spaceflight ↗</a></li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <div class="case-back">
+      <a class="text-link" href="index.html">Back to selected projects <span aria-hidden="true">↖</span></a>
+    </div>
   </main>
+
   <footer class="site-footer page-wrap"><span>© 2026 EVANGELINE WANG</span><span>DREAM A LITTLE BIGGER</span><a href="index.html">HOME ↑</a></footer>
+  <script src="dino.js" data-mode="rest" defer></script>
 </body>
 </html>

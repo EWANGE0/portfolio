@@ -1,4 +1,161 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>sRNA Regulatory Target Prediction — Evangeline Wang</title><link rel="stylesheet" href="../style.css"></head>
-<body><header class="site-header"><a class="wordmark" href="../index.html">Evangeline Wang<span class="wordmark-dot">.</span></a><nav><a href="../index.html#work">Work</a><a href="../index.html#about">About</a><a href="../dreamland.html">Dreamland</a></nav></header>
-<main class="page-wrap" style="min-height:70vh;padding:100px 0"><p class="eyebrow">PROJECT DETAIL · UNDER CONSTRUCTION</p><h1 style="font-size:clamp(42px,7vw,76px)">sRNA Regulatory Target Prediction</h1><p class="hero-statement">Machine learning for regulatory targets</p><p class="intro">This project page is a placeholder. Add the project's context, role, process, outcomes, and selected artifacts here.</p><a class="text-link" href="../index.html#work">Back to selected work <span>↖</span></a></main><footer class="site-footer page-wrap"><span>© 2026 EVANGELINE WANG</span><a href="../index.html">HOME ↑</a></footer></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>sRNA Regulatory Target Prediction — Evangeline Wang</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="../index.html">Evangeline Wang<span class="wordmark-dot">.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="../index.html#work">Projects</a>
+      <a href="../index.html#about">About</a>
+      <a href="../dreamland.html">Dreamland</a>
+    </nav>
+  </header>
+
+  <main class="page-wrap">
+    <section class="case-head">
+      <p class="eyebrow">07 / MACHINE LEARNING</p>
+      <h1>sRNA Regulatory Target Prediction</h1>
+      <p class="oneliner">Machine learning for regulatory targets.</p>
+    </section>
+
+    <figure class="case-figure is-diagram">
+      <img src="../assets/sRNA/web/srna-0.png" alt="SHAP beeswarm plot ranking features by their impact on model output; RNAplex energy has the largest effect, followed by distance and target length">
+      <figcaption>SHAP FEATURE IMPORTANCE</figcaption>
+    </figure>
+
+    <section class="case-grid">
+      <aside class="case-meta">
+        <p class="meta-label">My role</p>
+        <ul class="meta-list">
+          <li>Proposed &amp; tuned ML classifiers</li>
+          <li>Sampling pipeline for extremely imbalanced data</li>
+          <li>Model interpretation with SHAP</li>
+        </ul>
+        <p class="meta-label">Research advisor</p>
+        <ul class="meta-list"><li>Professor Brian Tjaden</li></ul>
+        <p class="meta-label">Research partner</p>
+        <ul class="meta-list"><li>Yildiz D.</li></ul>
+      </aside>
+      <div class="case-body">
+        <p class="lead">Using machine learning to examine how small RNAs (sRNAs) regulate their targets.</p>
+        <p>Small regulatory RNAs are widespread in bacteria, but finding which genes each one regulates doesn’t scale with how many sRNAs are being discovered, and computational predictions are limited in sensitivity and precision. We asked whether public RNA-seq expression data could help: using 2,143 <i>E. coli</i> samples and 177 <i>Salmonella</i> samples, we found groups of co-expressed genes and fed that information into machine learning models for target prediction.</p>
+        <p>Adding expression information significantly improved accuracy. We also found that the models did better when trained on smaller, higher-quality sets of known targets than on larger, noisier sets from high-throughput methods: better data, not more.</p>
+        <h2 class="body-label">What I did</h2>
+        <ul class="did-list">
+          <li>Proposed, tuned, and compared 6 ML classifiers (logistic regression, random forest, KNN, SVM, neural network, and gradient boosting) with GridSearchCV on 2,000+ samples; adding expression features raised prediction sensitivity from 39% to 48%.</li>
+          <li>Built a reusable sampling pipeline to handle severe class imbalance (~99% non-interactions). The function allowed the team to quickly test undersampling, oversampling, and SMOTE.</li>
+          <li>Interpreted model behavior with SHAP, visualizing the contribution of 15 features to show which expression-based signals most influenced predictions.</li>
+        </ul>
+      </div>
+    </section>
+
+    <figure class="case-figure deck" data-deck aria-roledescription="carousel" aria-label="Research presentation slides">
+      <div class="deck-track" tabindex="0" aria-label="Slides. Use the left and right arrow keys, or click the right side for the next slide.">
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="1 of 22">
+          <img src="../assets/sRNA/web/slides/slide-01.jpg" alt="Slide 1: Better Data, Not More: An ML Approach to Improving Prediction of Bacterial sRNA Regulatory Targets with Expression Data. Research advisor Professor Brian Tjaden, research partner Yildiz D, presented by Evangeline W." draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="2 of 22">
+          <img src="../assets/sRNA/web/slides/slide-02.jpg" alt="Slide 2: What? What are we working with?" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="3 of 22">
+          <img src="../assets/sRNA/web/slides/slide-03.jpg" alt="Slide 3: What did we mainly investigate?" loading="lazy" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="4 of 22">
+          <img src="../assets/sRNA/web/slides/slide-04.jpg" alt="Slide 4: Why is this important?" loading="lazy" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="5 of 22">
+          <img src="../assets/sRNA/web/slides/slide-05.jpg" alt="Slide 5: How did we approach the challenge?" loading="lazy" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="6 of 22">
+          <img src="../assets/sRNA/web/slides/slide-06.jpg" alt="Slide 6: What did we find?" loading="lazy" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="7 of 22">
+          <img src="../assets/sRNA/web/slides/slide-07.jpg" alt="Slide 7: What did I work on?" loading="lazy" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="8 of 22">
+          <img src="../assets/sRNA/web/slides/slide-08.jpg" alt="Slide 8: Machine learning approach" loading="lazy" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="9 of 22">
+          <img src="../assets/sRNA/web/slides/slide-09.jpg" alt="Slide 9: All about the data" loading="lazy" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="10 of 22">
+          <img src="../assets/sRNA/web/slides/slide-10.jpg" alt="Slide 10: Features" loading="lazy" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="11 of 22">
+          <img src="../assets/sRNA/web/slides/slide-11.jpg" alt="Slide 11: What can we do?" loading="lazy" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="12 of 22">
+          <img src="../assets/sRNA/web/slides/slide-12.jpg" alt="Slide 12: What did we do?" loading="lazy" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="13 of 22">
+          <img src="../assets/sRNA/web/slides/slide-13.jpg" alt="Slide 13: TPR of 0.593 while FPR below 0.05: ROC curves" loading="lazy" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="14 of 22">
+          <img src="../assets/sRNA/web/slides/slide-14.jpg" alt="Slide 14: Who?" loading="lazy" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="15 of 22">
+          <img src="../assets/sRNA/web/slides/slide-15.jpg" alt="Slide 15: Who? Photos of the people involved" loading="lazy" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="16 of 22">
+          <img src="../assets/sRNA/web/slides/slide-16.jpg" alt="Slide 16: Thank you for your attention!" loading="lazy" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="17 of 22">
+          <img src="../assets/sRNA/web/slides/slide-17.jpg" alt="Slide 17: Questions?" loading="lazy" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="18 of 22">
+          <img src="../assets/sRNA/web/slides/slide-18.jpg" alt="Slide 18: Extra info" loading="lazy" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="19 of 22">
+          <img src="../assets/sRNA/web/slides/slide-19.jpg" alt="Slide 19: Model hyperparameters" loading="lazy" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="20 of 22">
+          <img src="../assets/sRNA/web/slides/slide-20.jpg" alt="Slide 20: ROC curves by dataset size" loading="lazy" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="21 of 22">
+          <img src="../assets/sRNA/web/slides/slide-21.jpg" alt="Slide 21: SHAP feature importance" loading="lazy" draggable="false">
+        </div>
+        <div class="deck-slide" role="group" aria-roledescription="slide" aria-label="22 of 22">
+          <img src="../assets/sRNA/web/slides/slide-22.jpg" alt="Slide 22: SHAP comparison" loading="lazy" draggable="false">
+        </div>
+      </div>
+      <div class="deck-bar">
+        <figcaption>THE PRESENTATION</figcaption>
+        <div class="deck-progress" aria-hidden="true"><span></span></div>
+        <button type="button" class="deck-btn" data-prev aria-label="Previous slide">←</button>
+        <span class="deck-count" aria-live="polite">1 / 22</span>
+        <button type="button" class="deck-btn" data-next aria-label="Next slide">→</button>
+      </div>
+    </figure>
+
+    <section class="case-grid">
+      <aside class="case-meta">
+        <p class="meta-label">What’s next</p>
+      </aside>
+      <div class="case-body">
+        <p>Exploring more machine learning models and testing the program at scale.</p>
+      </div>
+    </section>
+
+    <figure class="case-figure is-diagram">
+      <img src="../assets/sRNA/web/srna-1.png" alt="SHAP comparison: a beeswarm plot beside a bar chart of mean absolute SHAP values per feature" loading="lazy">
+      <figcaption>SHAP COMPARISON</figcaption>
+    </figure>
+
+    <div class="case-back">
+      <a class="text-link" href="../index.html#work">Back to selected projects <span aria-hidden="true">↖</span></a>
+    </div>
+  </main>
+
+  <footer class="site-footer page-wrap">
+    <span>© 2026 EVANGELINE WANG</span>
+    <a href="../index.html">HOME ↑</a>
+  </footer>
+  <script src="../deck.js" defer></script>
+  <script src="../dino.js" defer></script>
+</body>
+</html>
